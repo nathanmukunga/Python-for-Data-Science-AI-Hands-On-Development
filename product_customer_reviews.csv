@@ -1,0 +1,51 @@
+review_id,product,rating,review_text,review_date
+R001,Wireless Headphones,5,"Amazing sound quality! The bass is deep, the battery lasts all day, and the headphones are very comfortable.",2026-09-01
+R002,Wireless Headphones,4,"Great headphones, clear sound and good battery life. The only problem is that the case feels a little cheap.",2026-09-02
+R003,Wireless Headphones,2,"The sound is okay, but the battery drains too quickly. Not worth the price!",2026-09-03
+R004,Wireless Headphones,5,"I love these headphones! Easy to connect, comfortable to wear, and excellent sound.",2026-09-04
+R005,Wireless Headphones,3,"Good sound quality, but the connection sometimes drops. The battery is average.",2026-09-05
+R006,Wireless Headphones,1,Terrible product. One side stopped working after two days! Very disappointed.,2026-09-06
+R007,Wireless Headphones,4,"Very comfortable and lightweight. The sound is clear, although the bass could be stronger.",2026-09-07
+R008,Wireless Headphones,5,Excellent battery life and fantastic sound. I use these headphones every day.,2026-09-08
+R009,Wireless Headphones,2,"The headphones look nice, but the microphone is poor and people cannot hear me clearly.",2026-09-09
+R010,Wireless Headphones,4,"Good value for money. Fast connection, nice design, and decent sound.",2026-09-10
+R011,Wireless Headphones,3,"The product works well, but it is not as comfortable as I expected.",2026-09-11
+R012,Wireless Headphones,5,Perfect for studying! The noise cancellation is excellent and the battery lasts a long time.,2026-09-12
+R013,Wireless Headphones,1,Bad quality! The headphones arrived damaged and would not charge.,2026-09-13
+R014,Wireless Headphones,4,I like the sound and the design. The controls are simple and easy to use.,2026-09-14
+R015,Wireless Headphones,3,"Average headphones. The sound is good, but the microphone and battery could be better.",2026-09-15
+R016,Smart Water Bottle,5,Excellent bottle! It keeps my water cold for hours and is easy to clean.,2026-09-16
+R017,Smart Water Bottle,4,"Good quality and beautiful design. The bottle keeps water cold, but the lid is difficult to open.",2026-09-17
+R018,Smart Water Bottle,2,The bottle leaks when I put it in my bag. Very frustrating!,2026-09-18
+R019,Smart Water Bottle,5,"I love this water bottle. It is strong, easy to clean, and keeps drinks cold.",2026-09-19
+R020,Smart Water Bottle,3,"The size is good, but the bottle is heavier than expected.",2026-09-20
+R021,Smart Water Bottle,1,Poor quality. The lid broke after one week and the bottle started leaking.,2026-09-21
+R022,Smart Water Bottle,4,"Nice bottle, good material, and it keeps water cold for a long time.",2026-09-22
+R023,Smart Water Bottle,5,Perfect for the gym! Easy to carry and very easy to clean.,2026-09-23
+R024,Smart Water Bottle,2,"The design is nice, but the lid leaks and is difficult to close.",2026-09-24
+R025,Smart Water Bottle,4,Useful product. It keeps drinks cold and the size is perfect for daily use.,2026-09-25
+R026,Smart Water Bottle,3,"It works as expected. Nothing special, but the quality is acceptable.",2026-09-26
+R027,Smart Water Bottle,5,Great quality! I use it every day and it is still in perfect condition.,2026-09-27
+R028,Smart Water Bottle,1,The bottle arrived with a broken lid. Customer service was slow to respond.,2026-09-28
+R029,Smart Water Bottle,4,"Lightweight, practical, and easy to clean. I recommend this bottle.",2026-09-29
+R030,Smart Water Bottle,3,"Good bottle, but the price is a little high for this quality.",2026-09-30
+R031,Laptop Stand,5,Very stable stand! It is easy to adjust and makes my desk more comfortable.,2026-10-01
+R032,Laptop Stand,4,"Good quality and strong material. The stand is stable, but it is a little heavy.",2026-10-02
+R033,Laptop Stand,2,The stand moves when I type. It is not stable enough for my laptop.,2026-10-03
+R034,Laptop Stand,5,"Excellent product! Easy to assemble, adjustable, and very useful for working.",2026-10-04
+R035,Laptop Stand,3,"The height is good, but the instructions were confusing and assembly took time.",2026-10-05
+R036,Laptop Stand,1,Very poor quality. One screw was missing and the stand was damaged.,2026-10-06
+R037,Laptop Stand,4,Strong and practical stand. It keeps my laptop at a comfortable height.,2026-10-07
+R038,Laptop Stand,5,"I love this stand! It is stable, adjustable, and perfect for my desk.",2026-10-08
+R039,Laptop Stand,2,Not worth the price. The material feels weak and the stand is difficult to adjust.,2026-10-09
+R040,Laptop Stand,4,Easy to assemble and very stable. The design is simple and clean.,2026-10-10
+R041,Laptop Stand,3,"The product is useful, but the size is smaller than I expected.",2026-10-11
+R042,Laptop Stand,5,Great stand for work and studying. Very stable and easy to adjust!,2026-10-12
+R043,Laptop Stand,1,Bad experience. The stand arrived broken and customer support did not help.,2026-10-13
+R044,Laptop Stand,4,"Good material, useful design, and a fair price. I recommend it.",2026-10-14
+R045,Laptop Stand,3,"It does the job, but the instructions and packaging could be better.",2026-10-15
+R046,Wireless Headphones,5,"Clear sound, comfortable fit, and long battery life. Excellent for travel.",2026-10-16
+R047,Smart Water Bottle,4,Easy to clean and keeps water cold. I only wish the lid opened more easily.,2026-10-17
+R048,Laptop Stand,5,"Stable, strong, and easy to adjust. This stand makes working much more comfortable.",2026-10-18
+R049,Wireless Headphones,2,The battery is weak and the microphone is not clear. The sound is acceptable.,2026-10-19
+R050,Smart Water Bottle,5,"Beautiful design, strong material, and no leaks. I use this bottle every day.",2026-10-20
